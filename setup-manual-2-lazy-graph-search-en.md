@@ -6,8 +6,7 @@
 ## The user only pastes this one line
 
 ```
-Read setup-manual-2-lazy-graph-search-en.md from
-https://github.com/flowant/llm-wiki-lazy-graph-search-bootstrap
+Read https://raw.githubusercontent.com/flowant/llm-wiki-lazy-graph-search-bootstrap/main/setup-manual-2-lazy-graph-search-en.md
 and, exactly as it directs, install
 lazy graph search into my wiki at <wiki path>, then report the
 verification results as a before/after table.
