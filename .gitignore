@@ -2,3 +2,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# 로컬 전용 — GitHub 배포 제외 (검증 하네스·데모 위키)
+.claude/
+user-wiki/
+_validation/
