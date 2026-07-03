@@ -1,12 +1,12 @@
 # lazy graph search 매뉴얼 — qmd 검색을 그래프로 업그레이드 (에이전트 실행형)
 
 > **이 매뉴얼의 수신자는 LLM 에이전트다** (Claude Code·Codex 등 무관). 사용자가 이 매뉴얼과 아래 한 줄을 주면, 에이전트인 **네가** 필요한 코드를 전부 작성해 스킬로 설치하고, 검증하고, 보고한다. **이 매뉴얼 하나가 전부다 — 동봉 파일은 없다.** 사용자가 직접 하는 일은 없다.
-> 전제: `[[wikilink]]` 마크다운 위키 + qmd 검색 동작 (없으면 `MANUAL-qmd.ko.md` 먼저).
+> 전제: `[[wikilink]]` 마크다운 위키 + qmd 검색 동작 (없으면 `setup-manual-1-qmd-ko.md` 먼저).
 
 ## 사용자는 이 한 줄만
 
 ```
-이 repo 의 MANUAL.ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
+이 repo 의 setup-manual-2-lazy-graph-search-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
 lazy graph search 를 설치하고, 검증 결과를 before/after 표로 보고하라.
 ```
 

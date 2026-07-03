@@ -6,22 +6,22 @@
 
 | 단계 | 매뉴얼 | 언제 | 무엇이 좋아지나 |
 |---|---|---|---|
-| 1 | [`MANUAL-qmd.ko.md`](MANUAL-qmd.ko.md) | 위키를 index 파일(목차)로 찾고 있다면 | **qmd** = 키워드+벡터 하이브리드 검색 (다국어 임베딩). 페이지가 수백 개여도 의미로 찾음. query·ingest·lint 스킬이 qmd 를 쓰도록 갱신, index 파일은 백업 후 은퇴 |
-| 2 | [`MANUAL.ko.md`](MANUAL.ko.md) / EN [`MANUAL.md`](MANUAL.md) | qmd 는 있는데 "이 주제 전부 종합해" 같은 넓은 질문이 아쉽다면 | **lazy graph search** = qmd 결과를 위키링크 그래프의 주제 커뮤니티로 확장. **기존 query 의 상위 호환** — 교체해도 결과는 같거나 더 정교 (반환이 항상 qmd 결과를 포함) |
+| 1 | [`setup-manual-1-qmd-ko.md`](setup-manual-1-qmd-ko.md) | 위키를 index 파일(목차)로 찾고 있다면 | **qmd** = 키워드+벡터 하이브리드 검색 (다국어 임베딩). 페이지가 수백 개여도 의미로 찾음. query·ingest·lint 스킬이 qmd 를 쓰도록 갱신, index 파일은 백업 후 은퇴 |
+| 2 | [`setup-manual-2-lazy-graph-search-ko.md`](setup-manual-2-lazy-graph-search-ko.md) / EN [`setup-manual-2-lazy-graph-search-en.md`](setup-manual-2-lazy-graph-search-en.md) | qmd 는 있는데 "이 주제 전부 종합해" 같은 넓은 질문이 아쉽다면 | **lazy graph search** = qmd 결과를 위키링크 그래프의 주제 커뮤니티로 확장. **기존 query 의 상위 호환** — 교체해도 결과는 같거나 더 정교 (반환이 항상 qmd 결과를 포함) |
 
 ## 사용법 — 한 줄 붙여넣기
 
 이 repo 를 받아, 코딩 에이전트에게:
 
 ```
-이 repo 의 MANUAL-qmd.ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
+이 repo 의 setup-manual-1-qmd-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
 qmd 검색을 설치하고, 검증 결과를 보고하라.
 ```
 
 qmd 가 이미 있다면 바로 2단계:
 
 ```
-이 repo 의 MANUAL.ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
+이 repo 의 setup-manual-2-lazy-graph-search-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
 lazy graph search 를 설치하고, 검증 결과를 before/after 표로 보고하라.
 ```
 
