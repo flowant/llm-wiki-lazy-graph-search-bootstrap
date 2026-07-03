@@ -6,7 +6,8 @@
 ## 사용자는 이 한 줄만
 
 ```
-이 repo 의 setup-manual-1-qmd-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
+https://github.com/flowant/llm-wiki-lazy-graph-search-bootstrap
+의 setup-manual-1-qmd-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
 qmd 검색을 설치하고, 검증 결과를 보고하라.
 ```
 

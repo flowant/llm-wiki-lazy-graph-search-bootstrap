@@ -11,17 +11,19 @@
 
 ## 사용법 — 한 줄 붙여넣기
 
-이 repo 를 받아, 코딩 에이전트에게:
+코딩 에이전트에게 아래 한 줄을 붙여넣으세요 (repo 를 clone 하지 않아도 됩니다 — 에이전트가 URL 에서 매뉴얼을 읽습니다):
 
 ```
-이 repo 의 setup-manual-1-qmd-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
+https://github.com/flowant/llm-wiki-lazy-graph-search-bootstrap
+의 setup-manual-1-qmd-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
 qmd 검색을 설치하고, 검증 결과를 보고하라.
 ```
 
 qmd 가 이미 있다면 바로 2단계:
 
 ```
-이 repo 의 setup-manual-2-lazy-graph-search-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
+https://github.com/flowant/llm-wiki-lazy-graph-search-bootstrap
+의 setup-manual-2-lazy-graph-search-ko.md 를 읽고, 그 지시대로 내 위키 <위키 경로> 에
 lazy graph search 를 설치하고, 검증 결과를 before/after 표로 보고하라.
 ```
 
