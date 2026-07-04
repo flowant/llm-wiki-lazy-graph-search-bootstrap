@@ -1,7 +1,7 @@
 # lazy graph search manual — upgrade qmd search with the wiki graph (agent-executable)
 
 > **The addressee of this manual is an LLM agent** (any coding agent — Claude Code, Codex, etc.). When the user hands you this manual with the one-liner below, **you** write all the code, install it as a skill, verify it, and report back. **This manual is everything — there are no bundled files.** The user does nothing by hand.
-> Prerequisite: a `[[wikilink]]` markdown wiki with working qmd search (if missing, apply `setup-manual-1-qmd-ko.md` first).
+> Prerequisite: a `[[wikilink]]` markdown wiki with working qmd search (if missing, apply `setup-manual-1-qmd-en.md` first).
 
 ## The user only pastes this one line
 

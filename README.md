@@ -8,7 +8,7 @@
 
 | Step | Manual | When | What you get |
 |---|---|---|---|
-| 1 | [`setup-manual-1-qmd-ko.md`](setup-manual-1-qmd-ko.md) (Korean) | Your wiki is still searched via an index file (table of contents) | **qmd** = keyword + vector hybrid search (multilingual embeddings). Finds pages by meaning even at hundreds of pages. Updates the query/ingest/lint skills; the index file is retired after backup |
+| 1 | [`setup-manual-1-qmd-en.md`](setup-manual-1-qmd-en.md) / KO [`setup-manual-1-qmd-ko.md`](setup-manual-1-qmd-ko.md) | Your wiki is still searched via an index file (table of contents) | **qmd** = keyword + vector hybrid search (multilingual embeddings). Finds pages by meaning even at hundreds of pages. Updates the query/ingest/lint skills; the index file is retired after backup |
 | 2 | [`setup-manual-2-lazy-graph-search-en.md`](setup-manual-2-lazy-graph-search-en.md) / KO [`setup-manual-2-lazy-graph-search-ko.md`](setup-manual-2-lazy-graph-search-ko.md) | qmd works, but broad "synthesize everything about X" questions come up short | **lazy graph search** = expands qmd results into topic communities on the wikilink graph. **A superset of your existing query** — switching never makes results worse (returns always include the qmd hits) |
 
 ## Usage — paste one line
@@ -16,12 +16,10 @@
 Paste this to your coding agent (no clone needed — the agent reads the manual from the URL):
 
 ```
-Read https://raw.githubusercontent.com/flowant/llm-wiki-lazy-graph-search-bootstrap/main/setup-manual-1-qmd-ko.md
+Read https://raw.githubusercontent.com/flowant/llm-wiki-lazy-graph-search-bootstrap/main/setup-manual-1-qmd-en.md
 and, exactly as it directs, install qmd search into my wiki at <wiki path>,
 then report the verification results.
 ```
-
-(The step-1 manual is currently Korean-only — coding agents follow it fine and will report back in your language.)
 
 If you already have qmd, go straight to step 2:
 
