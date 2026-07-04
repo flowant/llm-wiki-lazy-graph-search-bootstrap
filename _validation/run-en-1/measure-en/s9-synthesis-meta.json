@@ -1,0 +1,20 @@
+{
+ "before": {
+  "file": "/Users/bobtong/work/llm-wiki-lazy-graph-search-bootstrap/_validation/run-en-1/measure-en/s9-before-answer.md",
+  "gen_seconds": 28.6,
+  "chars": 2950,
+  "model_usage_keys": [
+   "claude-haiku-4-5-20251001",
+   "claude-fable-5"
+  ]
+ },
+ "after": {
+  "file": "/Users/bobtong/work/llm-wiki-lazy-graph-search-bootstrap/_validation/run-en-1/measure-en/s9-after-answer.md",
+  "gen_seconds": 32.3,
+  "chars": 3060,
+  "model_usage_keys": [
+   "claude-haiku-4-5-20251001",
+   "claude-fable-5"
+  ]
+ }
+}

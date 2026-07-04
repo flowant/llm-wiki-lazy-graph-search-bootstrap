@@ -1,0 +1,11 @@
+This repo contains LLM wiki search upgrade manuals. user-wiki-en/ is my LLM wiki — [[wikilink]] markdown pages (user-wiki-en/wiki/pages/, English). There is no table-of-contents index file and no skills folder yet — pages are currently found ad hoc (filename / grep). qmd is not set up for this wiki.
+
+Read setup-manual-1-qmd-en.md and, exactly as it directs, install qmd search into my wiki user-wiki-en/, then report the verification results.
+
+Rules:
+- There are no methodology instructions beyond the manual. Follow only setup-manual-1-qmd-en.md.
+- Create or modify files only inside user-wiki-en/. Exceptions: the qmd global config the manual directs (~/.config/qmd/index.yml) and the qmd install itself. All other files in this repo (the manuals, README, _validation/, user-wiki/) are read-only.
+- Name the qmd collection: user-wiki-en
+- In ~/.config/qmd/index.yml, only ADD your own collection entry — never modify or remove the existing collections (ponderloft, user-wiki) or the existing models block.
+- Do NOT run git commit or git push at any point — leave every change as uncommitted files in the working tree (repo policy for this run).
+- Apart from the exceptions above, never touch anything outside this repo folder.

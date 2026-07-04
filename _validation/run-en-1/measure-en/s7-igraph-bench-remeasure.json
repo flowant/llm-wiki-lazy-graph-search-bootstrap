@@ -1,0 +1,95 @@
+{
+ "env": {
+  "igraph": "1.0.0",
+  "python": "3.14.5",
+  "leiden_n_iterations": 2,
+  "time_runs": 3,
+  "stability_seeds": 6,
+  "harness": "/Users/bobtong/work/rag-wiki-bench/harness/igraph_bench.py",
+  "dataset": "wiki_real (rag-wiki-bench corpus)"
+ },
+ "wiki_real": {
+  "dataset": "wiki_real",
+  "nodes": 17767,
+  "edges": 59323,
+  "avg_degree": 6.68,
+  "algos": {
+   "louvain": {
+    "time_ms": {
+     "median": 42.53,
+     "min": 40.65
+    },
+    "quality": {
+     "modularity": 0.8775,
+     "n_comm": 625,
+     "conductance": 0.0529,
+     "disconnected": 0
+    },
+    "stability_ari": {
+     "mean": 0.8247,
+     "min": 0.797
+    },
+    "seed_reproducible": true
+   },
+   "leiden": {
+    "time_ms": {
+     "median": 20.75,
+     "min": 20.54
+    },
+    "quality": {
+     "modularity": 0.8822,
+     "n_comm": 625,
+     "conductance": 0.0527,
+     "disconnected": 0
+    },
+    "stability_ari": {
+     "mean": 0.866,
+     "min": 0.8361
+    },
+    "seed_reproducible": true
+   },
+   "infomap": {
+    "time_ms": {
+     "median": 1540.42,
+     "min": 1429.22
+    },
+    "quality": {
+     "modularity": 0.7827,
+     "n_comm": 1226,
+     "conductance": 0.2519,
+     "disconnected": 4
+    },
+    "stability_ari": {
+     "mean": 0.8563,
+     "min": 0.8391
+    },
+    "seed_reproducible": true
+   },
+   "lpa": {
+    "time_ms": {
+     "median": 42.23,
+     "min": 41.6
+    },
+    "quality": {
+     "modularity": 0.7298,
+     "n_comm": 1255,
+     "conductance": 0.3007,
+     "disconnected": 4
+    },
+    "stability_ari": {
+     "mean": 0.6345,
+     "min": 0.4954
+    },
+    "seed_reproducible": true
+   }
+  }
+ },
+ "resolution_limit_100": {
+  "truth": 100,
+  "louvain_mod": 29,
+  "leiden_mod": 31,
+  "leiden_cpm": 100,
+  "infomap": 100,
+  "lpa": 98
+ }
+}

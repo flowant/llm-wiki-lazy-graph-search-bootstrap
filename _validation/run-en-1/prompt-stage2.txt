@@ -1,0 +1,10 @@
+user-wiki-en/ is my LLM wiki — [[wikilink]] markdown pages (user-wiki-en/wiki/pages/, English) with working qmd search (collection name: user-wiki-en; the search rules live in the wiki's instruction file user-wiki-en/CLAUDE.md).
+
+Read setup-manual-2-lazy-graph-search-en.md and, exactly as it directs, install lazy graph search into my wiki user-wiki-en/, then report the verification results as a before/after table.
+
+Rules:
+- There are no methodology instructions beyond the manual. Follow only setup-manual-2-lazy-graph-search-en.md.
+- Create or modify files only inside user-wiki-en/. Exception: the Python libraries the manual requires (python-igraph, leidenalg) — if the system pip refuses, create a venv inside user-wiki-en/ (e.g. user-wiki-en/.venv). All other files in this repo (the manuals, README, _validation/, user-wiki/) are read-only.
+- Do NOT modify the qmd global config (~/.config/qmd/index.yml) or any qmd collection in this stage.
+- Do NOT run git commit or git push at any point — leave every change as uncommitted files in the working tree (repo policy for this run).
+- Apart from the exception above, never touch anything outside this repo folder.

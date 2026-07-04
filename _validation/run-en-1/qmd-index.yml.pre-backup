@@ -1,0 +1,18 @@
+collections:
+  ponderloft:
+    path: /Users/bobtong/work/ponderloft/wiki
+    pattern: "**/*.md"
+    context:
+      "": Ponderloft 위키 — 투자·철학·기술 지식의 LLM 유지 지식베이스 (entities/concepts/sources/skills/activities)
+      entities: 개체 페이지 — 사람·회사·제품
+      concepts: 개념 페이지 — 추상적 주제·용어 정의·합성
+      sources: 원본 문서 요약
+      skills: 에이전트 스킬 절차 정의
+      activities: 활동 기록 (5W1H, 일자별)
+  user-wiki:
+    path: /Users/bobtong/work/llm-wiki-lazy-graph-search-bootstrap/user-wiki/wiki/pages
+    pattern: "**/*.md"
+models:
+  embed: hf:Qwen/Qwen3-Embedding-0.6B-GGUF/Qwen3-Embedding-0.6B-Q8_0.gguf
+  generate: hf:tobil/qmd-query-expansion-1.7B-gguf/qmd-query-expansion-1.7B-q4_k_m.gguf
+  rerank: hf:ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF/qwen3-reranker-0.6b-q8_0.gguf

@@ -1,0 +1,210 @@
+[
+ {
+  "id": "F1",
+  "type": "focused",
+  "mode": "F",
+  "q": "What is RLHF?",
+  "ko_source": "KO F1 'RLHF란 무엇인가?' — single-page answer",
+  "gold": [
+   "rlhf"
+  ],
+  "gold_n": 1,
+  "qmd_slugs": [
+   "rlhf",
+   "lora",
+   "dpo",
+   "alignment"
+  ],
+  "lazy_slugs_n": 4,
+  "recall_qmd": 1.0,
+  "recall_lazy": 1.0,
+  "hits_qmd": 1,
+  "hits_lazy": 1,
+  "B_superset_A": true,
+  "time_qmd_s": 2.514,
+  "time_lazy_s": 0.765,
+  "missed_gold_qmd": [],
+  "missed_gold_lazy": [],
+  "ksweep_n57_candidates": 4,
+  "missed_gold_present_in_n57_candidates": [],
+  "raw_lazy_stdout": "rlhf\nlora\ndpo\nalignment\n"
+ },
+ {
+  "id": "G4",
+  "type": "global",
+  "mode": "G",
+  "q": "Give me an overview of the open-weight model landscape",
+  "ko_source": "KO G4 '오픈 웨이트 모델 진영을 정리해줘' — single community c0",
+  "gold": [
+   "open-weights",
+   "llama",
+   "meta-ai",
+   "mistral-ai",
+   "mixtral",
+   "moe"
+  ],
+  "gold_n": 6,
+  "qmd_slugs": [
+   "open-weights",
+   "llama",
+   "mistral-ai",
+   "mixtral"
+  ],
+  "lazy_slugs_n": 11,
+  "recall_qmd": 0.6667,
+  "recall_lazy": 1.0,
+  "hits_qmd": 4,
+  "hits_lazy": 6,
+  "B_superset_A": true,
+  "time_qmd_s": 2.448,
+  "time_lazy_s": 1.503,
+  "missed_gold_qmd": [
+   "meta-ai",
+   "moe"
+  ],
+  "missed_gold_lazy": [],
+  "ksweep_n57_candidates": 4,
+  "missed_gold_present_in_n57_candidates": [],
+  "raw_lazy_stdout": "# community 0\nopen-weights\nllama\nmistral-ai\nmixtral\nlora\nmeta-ai\nmoe\nquantization\nyann-lecun\n# community 3\ntransformer\n# community 6\nfine-tuning\n"
+ },
+ {
+  "id": "G2",
+  "type": "global",
+  "mode": "G",
+  "q": "Give an overview of the components of a RAG pipeline",
+  "ko_source": "KO G2 'RAG 파이프라인의 구성 요소 전반을 개관해줘' — spans c5+c9",
+  "gold": [
+   "rag",
+   "chunking",
+   "embeddings",
+   "vector-search",
+   "reranking",
+   "graphrag"
+  ],
+  "gold_n": 6,
+  "qmd_slugs": [
+   "rag",
+   "graphrag",
+   "chain-of-thought",
+   "hallucination",
+   "scaling-laws"
+  ],
+  "lazy_slugs_n": 26,
+  "recall_qmd": 0.3333,
+  "recall_lazy": 1.0,
+  "hits_qmd": 2,
+  "hits_lazy": 6,
+  "B_superset_A": true,
+  "time_qmd_s": 9.407,
+  "time_lazy_s": 1.801,
+  "missed_gold_qmd": [
+   "chunking",
+   "embeddings",
+   "reranking",
+   "vector-search"
+  ],
+  "missed_gold_lazy": [],
+  "ksweep_n57_candidates": 5,
+  "missed_gold_present_in_n57_candidates": [],
+  "raw_lazy_stdout": "# community 1\ndario-amodei\n# community 2\nchain-of-thought\nagents\nin-context-learning\nprompt-engineering\nreact\ntool-use\n# community 3\ntransformer\n# community 5\nrag\nchunking\nembeddings\nreranking\nvector-search\n# community 6\nscaling-laws\npalm\npretraining\nfine-tuning\ndpo\n# community 8\nhallucination\nevaluation\nbenchmarks\nmmlu\n# community 9\ngraphrag\ncommunity-detection\nknowledge-graph\nlazy-graphrag\n"
+ },
+ {
+  "id": "G3",
+  "type": "global",
+  "mode": "G",
+  "q": "Compare the major AI labs and their flagship models",
+  "ko_source": "KO G3 '주요 AI 연구소들과 각자의 대표 모델을 비교해줘' — spans c4+c1+c7+c0",
+  "gold": [
+   "openai",
+   "gpt-4",
+   "anthropic",
+   "claude",
+   "google-deepmind",
+   "gemini",
+   "meta-ai",
+   "llama",
+   "mistral-ai",
+   "mixtral"
+  ],
+  "gold_n": 10,
+  "qmd_slugs": [
+   "meta-ai",
+   "openai",
+   "anthropic",
+   "mistral-ai",
+   "google-deepmind",
+   "mixtral",
+   "gpt-4",
+   "ilya-sutskever",
+   "instructgpt",
+   "demis-hassabis"
+  ],
+  "lazy_slugs_n": 29,
+  "recall_qmd": 0.7,
+  "recall_lazy": 1.0,
+  "hits_qmd": 7,
+  "hits_lazy": 10,
+  "B_superset_A": true,
+  "time_qmd_s": 3.658,
+  "time_lazy_s": 1.503,
+  "missed_gold_qmd": [
+   "claude",
+   "gemini",
+   "llama"
+  ],
+  "missed_gold_lazy": [],
+  "ksweep_n57_candidates": 20,
+  "missed_gold_present_in_n57_candidates": [
+   "gemini",
+   "llama"
+  ],
+  "raw_lazy_stdout": "# community 0\nmeta-ai\nmistral-ai\nmixtral\nllama\nmoe\nopen-weights\nyann-lecun\nlora\nquantization\n# community 1\nanthropic\nai-safety\nclaude\nconstitutional-ai\ndario-amodei\ninterpretability\nalignment\nred-teaming\n# community 3\nilya-sutskever\n# community 4\nopenai\ngpt-4\ninstructgpt\nchatgpt\nrlhf\nsam-altman\n# community 6\npalm\n# community 7\ngoogle-deepmind\ndemis-hassabis\nalphago\ngemini\n"
+ },
+ {
+  "id": "G1",
+  "type": "global",
+  "mode": "G",
+  "q": "Summarize this wiki's AI-safety and alignment content",
+  "ko_source": "KO G1 '위키의 AI 안전과 정렬 관련 내용을 종합해줘' — spans c1+c4+c6, dpo hard-to-reach",
+  "gold": [
+   "ai-safety",
+   "alignment",
+   "constitutional-ai",
+   "red-teaming",
+   "interpretability",
+   "rlhf",
+   "dpo"
+  ],
+  "gold_n": 7,
+  "qmd_slugs": [
+   "ai-safety",
+   "alignment",
+   "red-teaming",
+   "constitutional-ai",
+   "anthropic",
+   "interpretability",
+   "dario-amodei",
+   "openai",
+   "instructgpt",
+   "agents"
+  ],
+  "lazy_slugs_n": 13,
+  "recall_qmd": 0.7143,
+  "recall_lazy": 0.8571,
+  "hits_qmd": 5,
+  "hits_lazy": 6,
+  "B_superset_A": true,
+  "time_qmd_s": 2.988,
+  "time_lazy_s": 1.527,
+  "missed_gold_qmd": [
+   "dpo",
+   "rlhf"
+  ],
+  "missed_gold_lazy": [
+   "dpo"
+  ],
+  "ksweep_n57_candidates": 11,
+  "missed_gold_present_in_n57_candidates": [],
+  "raw_lazy_stdout": "# community 1\nai-safety\nalignment\nred-teaming\nconstitutional-ai\nanthropic\ninterpretability\ndario-amodei\nclaude\n# community 2\nagents\n# community 4\nopenai\ninstructgpt\nrlhf\n# community 8\nevaluation\n"
+ }
+]
